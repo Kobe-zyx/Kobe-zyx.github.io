@@ -1,5 +1,21 @@
 /* style.css */
 
+@font-face {
+    font-family: 'Lexend';
+    src: url('/assets/fonts/Lexend-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap; /* 优化加载性能，避免文字闪烁 */
+}
+
+@font-face {
+    font-family: 'Lexend';
+    src: url('/assets/fonts/Lexend-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     /* 浅色模式变量 */
     --background-light: #ffffff;
